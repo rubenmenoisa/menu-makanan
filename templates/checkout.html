@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="checkout-page">
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="card header">
+        <h2>💳 Checkout</h2>
+        <a href="/cart">⬅ Kembali</a>
+    </div>
+
+    <!-- RINGKASAN PEMBAYARAN -->
+    <div class="card summary">
+        <p>
+            <span>Subtotal</span>
+            <span>Rp{{ subtotal }}</span>
+        </p>
+        <p>
+            <span>Ongkir</span>
+            <span>Rp{{ ongkir }}</span>
+        </p>
+        <p>
+            <span>Diskon</span>
+            <span style="color:green;">- Rp{{ diskon }}</span>
+        </p>
+
+        <hr>
+
+        <p>
+            <strong>Total Bayar</strong>
+            <strong style="color:#ff6b6b;font-size:20px;">
+                Rp{{ total }}
+            </strong>
+        </p>
+    </div>
+
+    <!-- INFO PESANAN -->
+    <div class="card" style="text-align:center;">
+        <h3 style="color:#28a745;margin-bottom:10px;">
+            ✅ Pesanan Berhasil
+        </h3>
+
+        <p style="color:#555;line-height:1.6;">
+            Terima kasih <b>{{ user }}</b> 🙏 <br>
+            Pesanan kamu sedang diproses oleh dapur kami 🍳
+        </p>
+
+        <br>
+
+        <a href="/menu">
+            <button>🍽️ Kembali ke Menu</button>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

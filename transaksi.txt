@@ -1,0 +1,19 @@
+naila | Subtotal: Rp53000 | Ongkir: Rp5000 | Diskon: Rp5300 | Total: Rp52700
+ruben | Subtotal: Rp87000 | Ongkir: Rp5000 | Diskon: Rp8700 | Total: Rp83300
+ruben | Subtotal: Rp30000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp35000
+yosafat laia | Subtotal: Rp23000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp28000
+yosafat laia | Subtotal: Rp12000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp17000
+siti | Subtotal: Rp20000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp25000
+ruben | Subtotal: Rp12000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp17000
+cahaya | Subtotal: Rp28000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp33000
+cahaya | Subtotal: Rp5000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp10000
+cahaya | Subtotal: Rp12000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp17000
+siti | Subtotal: Rp50000 | Ongkir: Rp5000 | Diskon: Rp5000 | Total: Rp50000
+siti | Subtotal: Rp25000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp30000
+ruben | Subtotal: Rp10000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp15000
+jamil | Subtotal: Rp27000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp32000
+ruben | Subtotal: Rp10000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp15000
+ruben | Subtotal: Rp18000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp23000
+ruben | Subtotal: Rp12000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp17000
+ruben | Subtotal: Rp15000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp20000
+naila | Subtotal: Rp20000 | Ongkir: Rp5000 | Diskon: Rp0 | Total: Rp25000

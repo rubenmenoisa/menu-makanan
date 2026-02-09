@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Riwayat Transaksi</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="riwayat-page">
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="card header">
+        <h2>📜 Riwayat Transaksi</h2>
+        <a href="/menu">⬅ Kembali</a>
+    </div>
+
+    {% if data %}
+        {% for item in data %}
+        <div class="card riwayat-item">
+            <p style="font-weight:bold;margin-bottom:5px;">
+                🧾 Pesanan
+            </p>
+            <p style="color:#555;line-height:1.6;">
+                {{ item }}
+            </p>
+        </div>
+        {% endfor %}
+    {% else %}
+        <div class="card" style="text-align:center;">
+            <p style="font-size:16px;">😴 Belum ada transaksi</p>
+            <p style="color:#777;margin-top:5px;">
+                Yuk pesan makanan favoritmu sekarang!
+            </p>
+            <br>
+            <a href="/menu" class="btn">🍽️ Lihat Menu</a>
+        </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>

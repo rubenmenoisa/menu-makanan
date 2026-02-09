@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Beranda</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="home-page">
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div>👋 Halo, <b>{{ user }}</b></div>
+    <div>
+        <a href="/cart">🛒 Keranjang ({{ cart_total }})</a>
+        <a href="/logout">Logout</a>
+    </div>
+</div>
+
+<!-- HERO SECTION -->
+<div class="home-hero">
+
+    <h1 class="home-title">🍴 WARUNG TRIO KECE RMN</h1>
+    <p class="home-tagline">
+        Makanan Enak • Harga Bersahabat • Pelayanan Cepat
+    </p>
+
+    <img
+        src="{{ url_for('static', filename='img/foto_saya.jpg') }}"
+        alt="Foto Pemilik"
+        class="home-photo"
+    >
+
+    <div class="home-action">
+        <a href="/menu" class="btn btn-big">🍽️ Lihat Menu</a>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Keranjang Belanja</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body class="cart-page">
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="card header">
+        <h2>🛒 Keranjang Belanja</h2>
+        <div>
+            <a href="/menu">⬅ Kembali</a> |
+            <a href="/clear-cart">🗑 Kosongkan</a>
+        </div>
+    </div>
+
+    {% if cart %}
+
+        <!-- ITEM LIST -->
+        {% for k, q in cart.items() %}
+        <div class="card item-row">
+
+            <!-- INFO ITEM -->
+            <div class="item-info">
+                <h4>{{ menu[k|int].nama }}</h4>
+                <p>Harga satuan: Rp{{ menu[k|int].harga }}</p>
+                <p>Jumlah: {{ q }}</p>
+            </div>
+
+            <!-- AKSI -->
+            <div style="text-align:right;">
+                <span class="badge">{{ q }}x</span><br><br>
+                <p style="font-weight:bold;color:#ff6b6b;">
+                    Rp{{ menu[k|int].harga * q }}
+                </p>
+                <a href="/remove/{{ k }}">❌ Hapus</a>
+            </div>
+
+        </div>
+        {% endfor %}
+
+        <!-- TOTAL -->
+        <div class="card total-box">
+            <p>Total Belanja</p>
+            <strong>Rp{{ total }}</strong>
+            <br><br>
+            <a href="/checkout">
+                <button>💳 Lanjut Checkout</button>
+            </a>
+        </div>
+
+    {% else %}
+
+        <!-- KOSONG -->
+        <div class="card" style="text-align:center;">
+            <h3>😢 Keranjang Kosong</h3>
+            <p style="margin:10px 0;color:#555;">
+                Yuk pilih makanan favorit kamu!
+            </p>
+            <a href="/menu" class="btn">🍽️ Pilih Menu</a>
+        </div>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>
